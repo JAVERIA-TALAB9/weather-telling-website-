@@ -16,12 +16,12 @@ const citysix = document.getElementById("six")
 
 
 async function getdata(cityname) {
-   const promise = await fetch(
-          `http://api.weatherapi.com/v1/current.json?key= 9b8f78866d894b2fab763237251306&q=${cityname}&aqi=yes`   
-    )
-    return await promise.json()
-    
+  const promise = await fetch(
+    `https://api.weatherapi.com/v1/current.json?key=9b8f78866d894b2fab763237251306&q=${cityname}&aqi=yes`
+  );
+  return await promise.json();
 }
+
 button.addEventListener("click", async () => {
     const value = input.value
     const result = await getdata(value)
